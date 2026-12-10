@@ -1,0 +1,608 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\compositions\\scene5-checklist.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\compositions\\scene7-endcard.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 8
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#s1-title",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.3",
+          "data-track-index": "1"
+        },
+        "sourceFile": "compositions/scene1-hook.html",
+        "bbox": {
+          "x": 140.03,
+          "y": 216,
+          "width": 799.92,
+          "height": 299.38
+        },
+        "time": 3.194,
+        "rect": {
+          "left": 140.03,
+          "top": 216,
+          "right": 939.95,
+          "bottom": 515.38,
+          "width": 799.92,
+          "height": 299.38
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "你知道嗎？小孩近視，一年該長多少度？",
+        "message": "<div> \"你知道嗎？小孩近視，一年該長多少度？\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.194,
+        "lastSeen": 3.194,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.194
+        ]
+      },
+      {
+        "selector": "#s2-truth",
+        "dataAttributes": {
+          "data-start": "2.2",
+          "data-duration": "6.1",
+          "data-track-index": "2"
+        },
+        "sourceFile": "compositions/scene2-myth.html",
+        "bbox": {
+          "x": 198,
+          "y": 994.41,
+          "width": 684,
+          "height": 220.18
+        },
+        "time": 15.972,
+        "rect": {
+          "left": 198,
+          "top": 994.41,
+          "right": 882,
+          "bottom": 1214.59,
+          "width": 684,
+          "height": 220.18
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "重點是「速度」不是「有沒有加深」",
+        "message": "<div> \"重點是「速度」不是「有沒有加深」\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.972,
+        "lastSeen": 15.972,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.972
+        ]
+      },
+      {
+        "selector": "#s3-num",
+        "dataAttributes": {
+          "data-start": "0.6",
+          "data-duration": "6.5",
+          "data-track-index": "2"
+        },
+        "sourceFile": "compositions/scene3-nocontrol.html",
+        "bbox": {
+          "x": 140.7,
+          "y": 860.5,
+          "width": 798.6,
+          "height": 217
+        },
+        "time": 22.361,
+        "rect": {
+          "left": 140.7,
+          "top": 860.5,
+          "right": 939.3,
+          "bottom": 1077.5,
+          "width": 798.6,
+          "height": 217
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "100150 ~ 度 / 年",
+        "message": "<div> \"100150 ~ 度 / 年\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.361,
+        "lastSeen": 22.361,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.361
+        ]
+      },
+      {
+        "selector": "#s4-num",
+        "dataAttributes": {
+          "data-start": "0.6",
+          "data-duration": "6.7",
+          "data-track-index": "2"
+        },
+        "sourceFile": "compositions/scene4-control.html",
+        "bbox": {
+          "x": 232.06,
+          "y": 857.5,
+          "width": 615.88,
+          "height": 217
+        },
+        "time": 28.75,
+        "rect": {
+          "left": 232.06,
+          "top": 857.5,
+          "right": 847.94,
+          "bottom": 1074.5,
+          "width": 615.88,
+          "height": 217
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "5075 ~ 度 / 年",
+        "message": "<div> \"5075 ~ 度 / 年\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.75,
+        "lastSeen": 28.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.75
+        ]
+      },
+      {
+        "selector": "#s4-sub",
+        "dataAttributes": {
+          "data-start": "2.4",
+          "data-duration": "4.9",
+          "data-track-index": "3"
+        },
+        "sourceFile": "compositions/scene4-control.html",
+        "bbox": {
+          "x": 290.64,
+          "y": 1081.5,
+          "width": 498.7,
+          "height": 72
+        },
+        "time": 28.75,
+        "rect": {
+          "left": 290.64,
+          "top": 1081.5,
+          "right": 789.34,
+          "bottom": 1153.5,
+          "width": 498.7,
+          "height": 72
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✓ 做法有效，繼續保持",
+        "message": "<div> \"✓ 做法有效，繼續保持\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.75,
+        "lastSeen": 28.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.75
+        ]
+      },
+      {
+        "selector": "#s5-warn",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "9.5",
+          "data-track-index": "1"
+        },
+        "sourceFile": "compositions/scene5-checklist.html",
+        "bbox": {
+          "x": 326.16,
+          "y": 198,
+          "width": 427.68,
+          "height": 171
+        },
+        "time": 35.139,
+        "rect": {
+          "left": 326.16,
+          "top": 198,
+          "right": 753.84,
+          "bottom": 369,
+          "width": 427.68,
+          "height": 171
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "超過 100 度 / 年或忽然跳很快？",
+        "message": "<div> \"超過 100 度 / 年或忽然跳很快？\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.139,
+        "lastSeen": 35.139,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.139
+        ]
+      },
+      {
+        "selector": "#s6-row2 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene6-recap.html",
+        "bbox": {
+          "x": 266.97,
+          "y": 1041,
+          "width": 546.06,
+          "height": 156
+        },
+        "time": 47.917,
+        "rect": {
+          "left": 266.97,
+          "top": 1041,
+          "right": 813.03,
+          "bottom": 1197,
+          "width": 546.06,
+          "height": 156
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "100 度以上",
+        "message": "<div> \"100 度以上\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 47.917,
+        "lastSeen": 47.917,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.917
+        ]
+      },
+      {
+        "selector": "#s6-row2 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene6-recap.html",
+        "bbox": {
+          "x": 512,
+          "y": 1187,
+          "width": 56,
+          "height": 81
+        },
+        "time": 47.917,
+        "rect": {
+          "left": 512,
+          "top": 1187,
+          "right": 568,
+          "bottom": 1268,
+          "width": 56,
+          "height": 81
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "↓",
+        "message": "<div> \"↓\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 47.917,
+        "lastSeen": 47.917,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.917
+        ]
+      },
+      {
+        "selector": "#s6-row2 > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene6-recap.html",
+        "bbox": {
+          "x": 428,
+          "y": 1282,
+          "width": 224,
+          "height": 81
+        },
+        "time": 47.917,
+        "rect": {
+          "left": 428,
+          "top": 1282,
+          "right": 652,
+          "bottom": 1363,
+          "width": 224,
+          "height": 81
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "調整策略",
+        "message": "<div> \"調整策略\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 47.917,
+        "lastSeen": 47.917,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.917
+        ]
+      },
+      {
+        "selector": "#s7-clinic",
+        "dataAttributes": {
+          "data-start": "0.6",
+          "data-duration": "8.2",
+          "data-track-index": "3"
+        },
+        "sourceFile": "compositions/scene7-endcard.html",
+        "bbox": {
+          "x": 210,
+          "y": 940.5,
+          "width": 660,
+          "height": 64
+        },
+        "time": 54.306,
+        "rect": {
+          "left": 210,
+          "top": 940.5,
+          "right": 870,
+          "bottom": 1004.5,
+          "width": 660,
+          "height": 64
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "三峽・自己的眼鏡・自己的驗光所",
+        "message": "<div> \"三峽・自己的眼鏡・自己的驗光所\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 54.306,
+        "lastSeen": 54.306,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          54.306
+        ]
+      }
+    ],
+    "duration": 57.5,
+    "samples": [
+      3.194,
+      9.583,
+      15.972,
+      22.361,
+      28.75,
+      35.139,
+      41.528,
+      47.917,
+      54.306
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 10,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.194,
+      15.972,
+      28.75,
+      41.528,
+      54.306
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.38 s (12.13–17.50 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 12.125,
+        "seconds": 5.375,
+        "floorSeconds": 3,
+        "until": 17.5
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.25 s (20.38–24.63 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 20.375,
+        "seconds": 4.25,
+        "floorSeconds": 3,
+        "until": 24.625
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.38 s (27.50–31.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 27.5,
+        "seconds": 4.375,
+        "floorSeconds": 3,
+        "until": 31.875
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.38 s (38.00–41.38 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 38,
+        "seconds": 3.375,
+        "floorSeconds": 3,
+        "until": 41.375
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.13 s (45.50–48.63 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 45.5,
+        "seconds": 3.125,
+        "floorSeconds": 3,
+        "until": 48.625
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.13 s (51.38–54.50 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 51.375,
+        "seconds": 3.125,
+        "floorSeconds": 3,
+        "until": 54.5
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 460
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

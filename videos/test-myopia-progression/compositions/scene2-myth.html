@@ -1,0 +1,75 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0e2a3d;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 380px 150px 0;
+      font-family: "Noto Sans JP", sans-serif;
+      color: #ffffff;
+      text-align: center;
+    }
+    #s2-myth-wrap {
+      position: relative;
+      display: inline-block;
+    }
+    #s2-myth {
+      font-size: 56px;
+      font-weight: 700;
+      color: #9fb8c8;
+      line-height: 1.4;
+    }
+    #s2-strike {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      height: 8px;
+      width: 100%;
+      background: #e2574c;
+      transform-origin: left center;
+      transform: scaleX(0);
+    }
+    #s2-truth {
+      margin-top: 80px;
+      font-size: 58px;
+      font-weight: 900;
+      color: #f2b134;
+      line-height: 1.5;
+    }
+  </style>
+  <div id="root" data-composition-id="scene2" data-width="1080" data-height="1920">
+    <div id="s2-myth-wrap" class="clip" data-start="0" data-duration="8.3" data-track-index="1">
+      <div id="s2-myth">度數加深<br />= 沒做好？</div>
+      <div id="s2-strike"></div>
+    </div>
+    <div id="s2-truth" class="clip" data-start="2.2" data-duration="6.1" data-track-index="2">
+      重點是「速度」<br />不是「有沒有加深」
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#s2-myth-wrap",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0,
+    );
+    tl.fromTo(
+      "#s2-strike",
+      { scaleX: 0 },
+      { scaleX: 1, duration: 0.5, ease: "power2.inOut" },
+      1.1,
+    );
+    tl.fromTo(
+      "#s2-truth",
+      { opacity: 0, y: 40, scale: 0.9 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "power3.out" },
+      2.2,
+    );
+    window.__timelines["scene2"] = tl;
+  </script>
+</template>

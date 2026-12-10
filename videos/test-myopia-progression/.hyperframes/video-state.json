@@ -1,0 +1,535 @@
+{
+  "version": 1,
+  "historyId": "95a488a3-71cf-4cd4-9bc1-908a01e2abd2",
+  "currentRevision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\72\\729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "compositions/scene1-hook.html": {
+      "hash": "c5564f6f5357790acb73d0bc76c60360cd28c6363afec0dcf7299137f07dfbbe",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\c5\\c5564f6f5357790acb73d0bc76c60360cd28c6363afec0dcf7299137f07dfbbe"
+    },
+    "compositions/scene2-myth.html": {
+      "hash": "81689d52843ce520dcd48d8e787d05d9a599c313cdc7ba7f424d636ac195b02b",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\81\\81689d52843ce520dcd48d8e787d05d9a599c313cdc7ba7f424d636ac195b02b"
+    },
+    "compositions/scene3-nocontrol.html": {
+      "hash": "a554496ced8363b163cbe011d4426a7f575cc8bc23a348ff7df8d5afd3dd25c4",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\a5\\a554496ced8363b163cbe011d4426a7f575cc8bc23a348ff7df8d5afd3dd25c4"
+    },
+    "compositions/scene4-control.html": {
+      "hash": "e58548cb02ecb78d9c3fc8b08317e242f928f6cdd2058055ec865cd83f77b59e",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\e5\\e58548cb02ecb78d9c3fc8b08317e242f928f6cdd2058055ec865cd83f77b59e"
+    },
+    "compositions/scene5-checklist.html": {
+      "hash": "6aeb9bbc1cc3e5e1c126dfdd97c41fd889c10a52e8df18ddfe5c35cd2a7f96e9",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\6a\\6aeb9bbc1cc3e5e1c126dfdd97c41fd889c10a52e8df18ddfe5c35cd2a7f96e9"
+    },
+    "compositions/scene6-recap.html": {
+      "hash": "0b09a59cfff6b2d7fe0ccfe3ab571a430b5c34f85c3a8f671f35d96160e27577",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\0b\\0b09a59cfff6b2d7fe0ccfe3ab571a430b5c34f85c3a8f671f35d96160e27577"
+    },
+    "compositions/scene7-endcard.html": {
+      "hash": "f969672b1ad82d091c00b00e95d82bdd626bd7719a61c4832301bff654c2982a",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\f9\\f969672b1ad82d091c00b00e95d82bdd626bd7719a61c4832301bff654c2982a"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "f5bdffda53b865409ab73d8b5879cf15d8af4ca324ee59fef45220745750cddc",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\f5\\f5bdffda53b865409ab73d8b5879cf15d8af4ca324ee59fef45220745750cddc"
+    },
+    "meta.json": {
+      "hash": "c3eb18e5ff8921d73a302d4d01d15b9100b0567cdb49a2c103c5f0b1679c9d35",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\c3\\c3eb18e5ff8921d73a302d4d01d15b9100b0567cdb49a2c103c5f0b1679c9d35"
+    },
+    "package.json": {
+      "hash": "cb2e0a36346134d8291adc01d63302211329c1e0e51a5d1d44235c7570c96f41",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\cb\\cb2e0a36346134d8291adc01d63302211329c1e0e51a5d1d44235c7570c96f41"
+    },
+    "script.txt": {
+      "hash": "c0eb7141cac4de3bfe7aa18ff2f73342526c5c18c6d5f80e133ac6bf1eee16b5",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\c0\\c0eb7141cac4de3bfe7aa18ff2f73342526c5c18c6d5f80e133ac6bf1eee16b5"
+    },
+    "assets/vo.wav": {
+      "hash": "4ddcf462bfca9c32ecbd1f06dc5dfb54b52e88730ece218bfef6e0dce2e8a4c5",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\4d\\4ddcf462bfca9c32ecbd1f06dc5dfb54b52e88730ece218bfef6e0dce2e8a4c5"
+    },
+    "check-output.json": {
+      "hash": "d292e1db6554e65003daf1e76249d4aa8bfc295494b2f039926c7fd7543cbf05",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\d2\\d292e1db6554e65003daf1e76249d4aa8bfc295494b2f039926c7fd7543cbf05"
+    },
+    "check-stderr.log": {
+      "hash": "9c76132f53058e1ec7dd791eb144dc0836be2f8cde2cba667b2cf8f96477dc70",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\9c\\9c76132f53058e1ec7dd791eb144dc0836be2f8cde2cba667b2cf8f96477dc70"
+    },
+    "check-output2.json": {
+      "hash": "bd4d1f571212118a46b4054e94dea3ec6192ce625551d027a609039a9fd1f4b1",
+      "content": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\bd\\bd4d1f571212118a46b4054e94dea3ec6192ce625551d027a609039a9fd1f4b1"
+    }
+  },
+  "revisions": {
+    "cb8ee647-b40e-4b12-bb5b-0ae54b3e10b2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796321759658,
+      "endedAt": 1796321759661,
+      "files": {
+        "check-output.json": {
+          "before": null,
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "8508fc04-2fd1-40a2-a25f-b4bd83c4cb51": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796321899739,
+      "endedAt": 1796321899791,
+      "files": {
+        "check-output.json": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\d2\\d292e1db6554e65003daf1e76249d4aa8bfc295494b2f039926c7fd7543cbf05"
+        },
+        "check-stderr.log": {
+          "before": null,
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\26\\268400dea6dc1e93197f9f82f2083dc746460171a489764eae46831198900f87"
+        },
+        "compositions/scene1-hook.html": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\fc\\fcdbefb5028d7cc8606c60b5e5837b642cab53588fa98073a582060603ffdced",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\c5\\c5564f6f5357790acb73d0bc76c60360cd28c6363afec0dcf7299137f07dfbbe"
+        },
+        "compositions/scene2-myth.html": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\53\\53349294c65b9b20eae480ffdb599a5917f155e2c4691273e39288d963902d8e",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\81\\81689d52843ce520dcd48d8e787d05d9a599c313cdc7ba7f424d636ac195b02b"
+        },
+        "compositions/scene3-nocontrol.html": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\b3\\b38452fe56fb4e21a9756ebb76c932862d7c34dac31e4b55cbb8b0a84b491779",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\a5\\a554496ced8363b163cbe011d4426a7f575cc8bc23a348ff7df8d5afd3dd25c4"
+        },
+        "compositions/scene4-control.html": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\3f\\3fe8dfb23b5b22903f2768b914592b0d1e6526373095cd6f6e0dc213c090dc58",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\e5\\e58548cb02ecb78d9c3fc8b08317e242f928f6cdd2058055ec865cd83f77b59e"
+        },
+        "compositions/scene5-checklist.html": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\cb\\cb7c2c7a1ac346f16aa7edf35c4d7ee5dbada1def014550dc3737dca7da2a6a2",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\6a\\6aeb9bbc1cc3e5e1c126dfdd97c41fd889c10a52e8df18ddfe5c35cd2a7f96e9"
+        },
+        "compositions/scene6-recap.html": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\df\\df589579f71d6e798ace0fec82ef7dad674deff4ce401221558ed40c492a67f3",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\0b\\0b09a59cfff6b2d7fe0ccfe3ab571a430b5c34f85c3a8f671f35d96160e27577"
+        },
+        "compositions/scene7-endcard.html": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\cb\\cb5d9f4dda3d6fe4580b02c52d5e62d65cbe32700295836f88ead9b4efee3d84",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\f9\\f969672b1ad82d091c00b00e95d82bdd626bd7719a61c4832301bff654c2982a"
+        }
+      }
+    },
+    "1114bdd6-6e4a-4f1a-8238-f1d09376e78e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796321900664,
+      "endedAt": 1796321900671,
+      "files": {
+        "check-output2.json": {
+          "before": null,
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "365f616f-c8ad-444d-a4a2-90f4182cea5b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796321901331,
+      "endedAt": 1796321901344,
+      "files": {
+        "check-stderr.log": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\26\\268400dea6dc1e93197f9f82f2083dc746460171a489764eae46831198900f87",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\84\\849cf4891b897e70e6cf2144e7830b3a17053ab0db22c14cf470aed70f087fdd"
+        }
+      }
+    },
+    "2b1e4df8-53d5-4d42-a5ad-7284480f10c3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796321932877,
+      "endedAt": 1796321932887,
+      "files": {
+        "check-output2.json": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\e3\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\bd\\bd4d1f571212118a46b4054e94dea3ec6192ce625551d027a609039a9fd1f4b1"
+        },
+        "check-stderr.log": {
+          "before": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\84\\849cf4891b897e70e6cf2144e7830b3a17053ab0db22c14cf470aed70f087fdd",
+          "after": "C:\\Users\\torna_3j3fz9h\\.cache\\hyperframes\\history\\95a488a3-71cf-4cd4-9bc1-908a01e2abd2\\blobs\\9c\\9c76132f53058e1ec7dd791eb144dc0836be2f8cde2cba667b2cf8f96477dc70"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "940b663b-effe-408f-95e5-bc4daba99592"
+    },
+    "revisions": {
+      "cb8ee647-b40e-4b12-bb5b-0ae54b3e10b2": [
+        {
+          "id": "5075a657-68fb-41aa-aa77-ce336511bf65",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796321775047,
+          "contentHash": "ab820fe8ee9900c9ad568a581b2638cc2f697b669cc92469118edb3051318600",
+          "revision": "cb8ee647-b40e-4b12-bb5b-0ae54b3e10b2",
+          "inputFingerprint": "cb743873c427f3994cd5f1b174d5636f13190129b749c12c77111d8c6d34be5c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "e890813d-a29f-4154-8bcc-64bb720eecf4"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "f62f1130-45b7-4e61-8300-260a101b3cad",
+        "scope": "project",
+        "report": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\checks\\f62f1130-45b7-4e61-8300-260a101b3cad.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796321745682,
+        "contentHash": "ab820fe8ee9900c9ad568a581b2638cc2f697b669cc92469118edb3051318600",
+        "revision": null,
+        "inputFingerprint": "212303866c6d1872c01846312dd5ceb71d1a6e0e4439c5b181b639a3928c1e02",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "940b663b-effe-408f-95e5-bc4daba99592",
+        "scope": "project",
+        "report": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\checks\\940b663b-effe-408f-95e5-bc4daba99592.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796321920177,
+        "contentHash": "b3af7d5aa7a9a58305cf4c992c187709b66967af78be66c51f69b18606f27e4a",
+        "revision": null,
+        "inputFingerprint": "8e06d25bc3895d44f11c4ce5825bb43a0f607114d607709f92efc92c57b18bd0",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+      "id": "b23f40db-041c-437a-89f2-0b0c102476e0-9"
+    },
+    "revisions": {
+      "2b1e4df8-53d5-4d42-a5ad-7284480f10c3": [
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-0",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-00-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941096,
+          "contentHash": "b8ac2db26530ce70b8f762bf913d1cbbbb1cf80fd80d86c175dae59712209ba0",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-1",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-01-at-5s.png",
+          "time": 5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941096,
+          "contentHash": "d35a5f622939edda09ecb49139aff5ad0eab4c10bf504cd7bf7e4b4f02a9fd65",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-2",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-02-at-13s.png",
+          "time": 13,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941096,
+          "contentHash": "bc7df39de0cdd645b122bc492955b65f648fa20a59452452f5fc5e06235829c2",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-3",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-03-at-20s.png",
+          "time": 20,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941097,
+          "contentHash": "2d99f7f30fc51ee57bf21eced5460488317ab03e4bfbc7bef56620c01f2564dc",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-4",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-04-at-27s.png",
+          "time": 27,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941097,
+          "contentHash": "ecf33c22704dead4ff4ec84bda519475e76610d472bb1374445781289fa11ea4",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-5",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-05-at-34s.png",
+          "time": 34,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941098,
+          "contentHash": "3ca78140c5182627331e32fe238f391c8d14b0325f0b63a389bdc542011d1678",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-6",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-06-at-43s.png",
+          "time": 43,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941098,
+          "contentHash": "0ee5f36533aa33e64997b45ecf5bc25fe3c9e4ef7cb103438ed79e408a3cc0af",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-7",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-07-at-50s.png",
+          "time": 50,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941099,
+          "contentHash": "170e72a32907a39ee71de2e5c4cae3c46a74835ed53846178a5d5913ddc6e030",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-8",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-08-at-53s.png",
+          "time": 53,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941100,
+          "contentHash": "2a259f6adb0a1704c166c4d96e40dffe702e8611a7660260ec3cfd6aa5d3ee6a",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "b23f40db-041c-437a-89f2-0b0c102476e0-9",
+          "image": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\.hyperframes\\artifacts\\snapshots\\524a584d-9da1-4197-919b-b3b80b368eb9\\frame-09-at-57.25s.png",
+          "time": 57.25,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796321941101,
+          "contentHash": "2a259f6adb0a1704c166c4d96e40dffe702e8611a7660260ec3cfd6aa5d3ee6a",
+          "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3",
+          "inputFingerprint": "571e814e23eb5836aafa7ea80d88afad4c1b603610552c6d5d3b10690862b02f",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e890813d-a29f-4154-8bcc-64bb720eecf4",
+      "completedAt": 1796322125522,
+      "output": "C:\\Users\\torna_3j3fz9h\\Desktop\\optometry-notes\\videos\\test-myopia-progression\\renders\\test-myopia-draft.mp4",
+      "status": "completed",
+      "revision": "2b1e4df8-53d5-4d42-a5ad-7284480f10c3"
+    },
+    "retainedRevisions": [
+      "2b1e4df8-53d5-4d42-a5ad-7284480f10c3"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

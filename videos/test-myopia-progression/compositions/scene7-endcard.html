@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0e2a3d;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 420px 150px 0;
+      font-family: "Noto Sans JP", sans-serif;
+      color: #ffffff;
+      text-align: center;
+    }
+    #s7-rule {
+      width: 120px;
+      height: 6px;
+      background: #f2b134;
+      margin-bottom: 40px;
+    }
+    #s7-name {
+      font-size: 58px;
+      font-weight: 900;
+    }
+    #s7-clinic {
+      margin-top: 22px;
+      font-size: 36px;
+      font-weight: 700;
+      color: #9fb8c8;
+      line-height: 1.6;
+    }
+    #s7-cta {
+      margin-top: 72px;
+      font-size: 34px;
+      font-weight: 700;
+      color: #5fc9c0;
+    }
+  </style>
+  <div id="root" data-composition-id="scene7" data-width="1080" data-height="1920">
+    <div id="s7-rule" class="clip" data-start="0" data-duration="8.8" data-track-index="1"></div>
+    <div id="s7-name" class="clip" data-start="0.2" data-duration="8.6" data-track-index="2">
+      李錫彥
+    </div>
+    <div id="s7-clinic" class="clip" data-start="0.6" data-duration="8.2" data-track-index="3">
+      三峽・自己的眼鏡<br />自己的驗光所
+    </div>
+    <div id="s7-cta" class="clip" data-start="2.2" data-duration="6.6" data-track-index="4">
+      有疑問，歡迎來診所檢查
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#s7-rule",
+      { opacity: 0, scaleX: 0 },
+      { opacity: 1, scaleX: 1, duration: 0.4, ease: "power3.out" },
+      0,
+    );
+    tl.fromTo(
+      "#s7-name",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.2,
+    );
+    tl.fromTo(
+      "#s7-clinic",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.6,
+    );
+    tl.fromTo(
+      "#s7-cta",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      2.2,
+    );
+    window.__timelines["scene7"] = tl;
+  </script>
+</template>

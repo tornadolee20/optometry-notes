@@ -1,0 +1,94 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0e2a3d;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 330px 150px 0;
+      font-family: "Noto Sans JP", sans-serif;
+      color: #ffffff;
+      text-align: center;
+    }
+    #s5-warn {
+      font-size: 52px;
+      font-weight: 900;
+      color: #e2574c;
+      line-height: 1.4;
+    }
+    #s5-header {
+      margin-top: 70px;
+      font-size: 40px;
+      font-weight: 700;
+      color: #9fb8c8;
+    }
+    .s5-item {
+      margin-top: 36px;
+      font-size: 46px;
+      font-weight: 800;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+    }
+    .s5-check {
+      color: #5fc9c0;
+      font-size: 46px;
+    }
+  </style>
+  <div id="root" data-composition-id="scene5" data-width="1080" data-height="1920">
+    <div id="s5-warn" class="clip" data-start="0" data-duration="9.5" data-track-index="1">
+      超過 100 度 / 年<br />或忽然跳很快？
+    </div>
+    <div id="s5-header" class="clip" data-start="2.1" data-duration="7.4" data-track-index="2">
+      該回診所確認：
+    </div>
+    <div id="s5-item1" class="s5-item clip" data-start="3.0" data-duration="6.5" data-track-index="3">
+      <span class="s5-check">✓</span><span>角膜塑型片</span>
+    </div>
+    <div id="s5-item2" class="s5-item clip" data-start="4.3" data-duration="5.2" data-track-index="4">
+      <span class="s5-check">✓</span><span>點藥濃度</span>
+    </div>
+    <div id="s5-item3" class="s5-item clip" data-start="5.6" data-duration="3.9" data-track-index="5">
+      <span class="s5-check">✓</span><span>整體策略</span>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#s5-warn",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0,
+    );
+    tl.fromTo(
+      "#s5-header",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      2.1,
+    );
+    tl.fromTo(
+      "#s5-item1",
+      { opacity: 0, x: -60 },
+      { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" },
+      3.0,
+    );
+    tl.fromTo(
+      "#s5-item2",
+      { opacity: 0, x: -60 },
+      { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" },
+      4.3,
+    );
+    tl.fromTo(
+      "#s5-item3",
+      { opacity: 0, x: -60 },
+      { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" },
+      5.6,
+    );
+    window.__timelines["scene5"] = tl;
+  </script>
+</template>
